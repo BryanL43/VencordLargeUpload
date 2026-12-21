@@ -3,7 +3,7 @@ name: Sync upstream
 on:
   workflow_dispatch: # Allows manual triggering of the workflow
   schedule:
-    - cron: '0 8 * * *' # Runs every day at 08:00 UTC
+    # - cron: '0 8 * * *' # Runs every day at 08:00 UTC
 
 jobs:
   sync:
